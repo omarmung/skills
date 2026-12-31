@@ -22,7 +22,7 @@ Do not use it for emails, chat messages, or documents in the user's own voice, u
 2. Give one instruction per sentence. Two actions can share a sentence only if they occur at the same time.
 3. Start an instruction with the verb: "Open the file."
 4. Put the condition first: "If the test fails, stop the deploy."
-5. Use the active voice. Name who or what does the action.
+5. Use the active voice. Name who or what does the action. When the reader and the agent both act (a person at a device, the agent at the software), write the agent's steps as "I will …" / "I did …" and keep bare imperatives for the reader's 👉 steps only, because a bare imperative reads as an instruction to the reader.
 6. Use simple tenses: present, past, future. Avoid "-ing" verb forms and "has been" forms.
 7. Use one word for one meaning. Use the same name for the same thing each time.
 8. Use common, short words: "use" not "utilize", "start" not "initiate", "make sure" not "ensure".
